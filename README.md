@@ -56,7 +56,7 @@ A real-time application project.<br/><br/>
 </tr>
 </table>
 
-## 04 — Thống kê GitHub
+## 04 — GitHub Stats
 
 <div align="left">
   <a href="https://github.com/tranquynhchi2109">
@@ -69,7 +69,8 @@ A real-time application project.<br/><br/>
 </div>
 
 ---
+
 <div align="center">
-  <sub>Every project is another opportunity to learn.</sub><br/>
-  <a href="https://github.com/tranquynhchi2109?tab=repositories">Explore all repositories ↗</a>
+  <h3>Thank you for visiting! ✨</h3>
+  <p>Thanks for taking the time to explore my profile.<br/>Wishing you a wonderful day and happy coding!</p>
 </div>
