@@ -56,14 +56,16 @@ A real-time application project.<br/><br/>
 </tr>
 </table>
 
-## 04 — GitHub activity
+## 04 — Thống kê GitHub
 
-<div align="center">
+<div align="left">
   <a href="https://github.com/tranquynhchi2109">
-    <img width="100%" src="assets/activity.svg" alt="Recent commit activity across four repositories" />
+    <img src="https://github-stats-extended.vercel.app/api?username=tranquynhchi2109&amp;show_icons=true&amp;theme=radical&amp;locale=en" alt="Trần Quỳnh Chi's GitHub Stats" />
   </a>
-  <br/>
-  <sub><a href="https://github.com/tranquynhchi2109#js-contribution-activity">View live GitHub contributions ↗</a></sub>
+  <br/><br/>
+  <a href="https://github.com/tranquynhchi2109?tab=repositories">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tranquynhchi2109&amp;layout=compact&amp;theme=radical&amp;langs_count=6&amp;locale=en" alt="Most Used Languages" />
+  </a>
 </div>
 
 ---
