@@ -60,8 +60,10 @@ A real-time application project.<br/><br/>
 
 <div align="center">
   <a href="https://github.com/tranquynhchi2109">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tranquynhchi2109&amp;bg_color=0d1117&amp;color=a5b4fc&amp;line=818cf8&amp;point=22d3ee&amp;area=true&amp;hide_border=true" alt="Live GitHub activity graph" />
+    <img width="100%" src="assets/activity.svg" alt="Recent commit activity across four repositories" />
   </a>
+  <br/>
+  <sub><a href="https://github.com/tranquynhchi2109#js-contribution-activity">View live GitHub contributions ↗</a></sub>
 </div>
 
 ---
